@@ -18,7 +18,7 @@ supplychain-opt/
     plots.py
   core/
     etl.py         # load CSVs
-    features.py    # (helpers if you want to extend ML features)
+    features.py    # helpers
     forecasting.py # ETS + seasonal-naive forecasting
     optimization.py# ROP/EOQ policy
     simulate.py    # Monte Carlo engine
@@ -55,9 +55,5 @@ streamlit run app/ui.py
 - **Suppliers**: risk ranking table.
 
 ## Notes
-- The forecasting module is deliberately simple and fast. You can plug in SARIMA/Prophet/XGBoost later by adding models and a CV selector.
-- The simulation is stylized for speed. Replace with your lead-time distributions & purchase order logic as needed.
 - All parameters are in `conf/config.yaml`.
 
-## License
-MIT
