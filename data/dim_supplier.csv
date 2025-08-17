@@ -1,0 +1,6 @@
+supplier_id,name,country,lead_time_mean,lead_time_std,on_time_pct
+SUP1,Supplier 1,MY,19,2,0.756
+SUP2,Supplier 2,CN,15,2,0.899
+SUP3,Supplier 3,IN,21,2,0.921
+SUP4,Supplier 4,TH,19,5,0.87
+SUP5,Supplier 5,TH,7,4,0.959

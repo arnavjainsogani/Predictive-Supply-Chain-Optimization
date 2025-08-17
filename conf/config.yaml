@@ -1,0 +1,11 @@
+horizon_weeks: 12
+service_level_target: 0.95
+z_value: 1.645     # for ~95% service
+holding_cost_per_unit_year: 2.5
+order_cost_per_order: 50.0
+penalty_cost_per_unit: 8.0
+budget: 250000.0
+capacity_units: 50000
+rolling_cv:
+  window_weeks: 52
+  step_weeks: 4

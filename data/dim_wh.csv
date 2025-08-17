@@ -1,0 +1,4 @@
+wh_id,name,region,tz
+WH1,Warehouse 1,North,Asia/Kolkata
+WH2,Warehouse 2,South,Asia/Kolkata
+WH3,Warehouse 3,West,Asia/Kolkata
